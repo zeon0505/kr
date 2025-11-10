@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page Bootstrap</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      scroll-behavior: smooth;
+    }
+    
+    .hero { background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(255, 223, 223, 0.6)),
+                  url("./download.jpg") center/cover no-repeat;
+      color: white;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      padding-top: 70px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-danger bg-danger  fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#"><img src="./zeon.png" alt="" width="50" height="50"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarnav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  
+<!-- Hero Section -->
+
+<section class="hero">
+  <div class="container">
+    <h1 class="display-3 fw-bold">Welcome to Kamen Rider Fan</h1>
+    <p class="lead">Kamen Rider Heisei Generation Forever</p>
+    <a href="#about" class="btn btn-danger btn-lg mt-3">Get Started</a>
+  </div>
+</section>
+
+<!-- About   -->
+
+<section id="about" class="py-5">
+  <div class="container text-center">
+    <h2 class="mb-4">About Rider</h2>
+    <p class="text-muted">Heisei Kamen Raidā Shirīzu is the second production era of the Kamen Rider Series. It refers to the Heisei period (平成時代, Heisei-jidai), the period of Japanese history corresponding to the reign of the Heisei Emperor, Akihito, from January 8, 1989, the first day after the death of the previous Emperor, Hirohito, father of Akihito, to the effective abdication of the latter, on April 30th, 2019, announced years earlier, in August 2016, causing the media for the era last years to acknowledge the end of the era. In accordance with Japanese customs, Akihito will be posthumously renamed "Emperor Heisei", upon his future death</p>
+  </div>
+
+<!--Testimoni-->
+<section id="services" class="py-5 bg-light">
+  <div class="container text-center">
+    <h1 class="mb-5 fw-bold">Testimoni</h1>
+    <div class="row">
+      <div class="col-md-4">
+        <div class="card shadow-sm p-auto">
+          <img src="./zio.jpg" alt="">
+          <h4>Kamen Rider Zio</h4>
+          <p>"The legacy of the Heisei Kamen Riders has carried on throughout the era.
+And now, they pass their power on to the new generation!
+Rejoice! For the birth of a new king"</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow-sm p-auto">
+          <img src="./decade.jpg" alt="">
+          <h4>Kamen Rider Decade</h4>
+          <p>"Everyone travels to discover their own world, and no one has the right to determine 
+            their path except themselves"</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow-sm p-auto">
+          <img src="./gaim.jpg" alt="">
+          <h4>Kamen Rider Gaim</h4>
+ <p>"Even with the threat of extinction looming, its tragically human to hold on to our own petty grudges
+            . War. Religion. Racial tension. You think they could put all that aside and work together"</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <form>
+          <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control" placeholder="Your name">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="Your email">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="4" placeholder="Your message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-danger w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-danger text-white text-center py-3">
+  <p class="mb-0">&copy; 2025 Zeon. All rights reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
